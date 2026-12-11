@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>CivicFix - Urban Issue Tracking Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      .status-indicator {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        display: inline-block;
+        margin-right: 6px;
+      }
+      .timeline-connector {
+        width: 2px;
+        background-color: #D1D5DB;
+        height: 100%;
+        position: absolute;
+        left: 15px;
+        top: 0;
+        bottom: 0;
+        z-index: 0;
+      }
+      .timeline-dot {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1;
+        position: relative;
+      }
+      .timeline-dot.active {
+        background-color: #3B82F6;
+        color: white;
+      }
+      .timeline-dot.completed {
+        background-color: #10B981;
+        color: white;
+      }
+      .timeline-dot.pending {
+        background-color: #F3F4F6;
+        border: 2px solid #D1D5DB;
+        color: #9CA3AF;
+      }
+      .timeline-dot.delayed {
+        background-color: #EF4444;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

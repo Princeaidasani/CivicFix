@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment variables - never commit secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded issue photos
+uploads/*
+!uploads/.gitkeep
+
+# Drizzle migration output
+migrations/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+vite.config.ts.*
+*.tar.gz
